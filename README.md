@@ -9,3 +9,6 @@ colorful text colurful text
 <br>
 stamps
 and more
+<br>
+
+DONT bulleh me. . im not lazy *lies
