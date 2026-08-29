@@ -1,6 +1,6 @@
 making my own ok wip HLEP
 <br>
-![1](remake.png)
+<p align="center"><img src="https://raw.githubusercontent.com/unpleasant-like/pob/refs/heads/main/remake.png" width=760/><p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Henny+Penny&pause=1000&color=F2ACF4&center=true&width=435&lines=oh+to+feel+the+world+as+others+do+." alt="Typing SVG" /></a>
 <br>
 divider
@@ -12,5 +12,3 @@ and more
 <br>
 
 DONT bulleh me. . im not lazy *lies
-
-<p align="center"><img src="https://raw.githubusercontent.com/unpleasant-like/pob/refs/heads/main/remake.png" width=800/><p align="center">
