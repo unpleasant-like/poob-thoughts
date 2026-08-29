@@ -11,4 +11,4 @@ stamps
 and more
 <br>
 
-DONT bulleh me. . im not lazy *lies
+<p align="center">HOLY SHIT I DID IT WITHOUT FILING IT!!!!!!@@OMG OMG OMG WTF YAY YES<p align="center">
