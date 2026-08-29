@@ -13,4 +13,4 @@ and more
 
 DONT bulleh me. . im not lazy *lies
 
-<p align="center"><img src="https://raw.githubusercontent.com/unpleasant-like/pob/refs/heads/main/remake.png" width=100/><p align="center">
+<p align="center"><img src="https://raw.githubusercontent.com/unpleasant-like/pob/refs/heads/main/remake.png" width=800/><p align="center">
